@@ -1,0 +1,334 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   RESET
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#eef5f3;
+    color:#263238;
+    min-height:100vh;
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.header{
+    margin-bottom:30px;
+}
+
+.header h1{
+    color:#2e7d32;
+    font-size:34px;
+    font-weight:700;
+}
+
+.header p{
+    color:#607d8b;
+    margin-top:8px;
+    font-size:15px;
+}
+
+/* ==========================
+   DASHBOARD
+========================== */
+
+.dashboard{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:25px;
+    margin-bottom:30px;
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.card{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+/* ==========================
+   FORM
+========================== */
+
+label{
+    display:block;
+    margin-bottom:8px;
+    margin-top:15px;
+    font-weight:500;
+}
+
+input,
+select{
+    width:100%;
+    padding:13px;
+    border:1px solid #d9d9d9;
+    border-radius:10px;
+    font-size:15px;
+    transition:.3s;
+    background:white;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#2e7d32;
+    box-shadow:0 0 0 4px rgba(46,125,50,.15);
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+button{
+    width:100%;
+    margin-top:25px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#2e7d32;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1b5e20;
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   SUMMARY
+========================== */
+
+.summary{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.stat{
+    background:#f6faf7;
+    border-left:6px solid #2e7d32;
+    padding:20px;
+    border-radius:12px;
+}
+
+.stat h2{
+    color:#2e7d32;
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+.stat p{
+    color:#607d8b;
+    font-size:14px;
+}
+
+/* ==========================
+   INVENTORY TABLE
+========================== */
+
+.inventory-card{
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.inventory-card h2{
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2e7d32;
+    color:white;
+    padding:14px;
+    text-align:left;
+}
+
+th:first-child{
+    border-radius:10px 0 0 0;
+}
+
+th:last-child{
+    border-radius:0 10px 0 0;
+}
+
+td{
+    padding:14px;
+    border-bottom:1px solid #eeeeee;
+}
+
+tr:hover{
+    background:#f8fbf9;
+}
+
+/* ==========================
+   STATUS BADGES
+========================== */
+
+.available{
+    background:#d4edda;
+    color:#155724;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:500;
+}
+
+.low{
+    background:#fff3cd;
+    color:#856404;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:500;
+}
+
+.critical{
+    background:#f8d7da;
+    color:#721c24;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:500;
+}
+
+/* ==========================
+   INVENTORY LIST
+========================== */
+
+#inventoryList{
+    list-style:none;
+}
+
+#inventoryList li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f8fbf9;
+    margin-bottom:12px;
+    padding:15px 18px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+#inventoryList li:hover{
+    background:#edf7f0;
+}
+
+/* ==========================
+   ITEM NAME
+========================== */
+
+.item-name{
+    font-weight:600;
+}
+
+.item-stock{
+    color:#607d8b;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    color:#90a4ae;
+    font-size:14px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:900px){
+
+.dashboard{
+    grid-template-columns:1fr;
+}
+
+.container{
+    width:95%;
+}
+
+.header h1{
+    font-size:28px;
+}
+
+table{
+    font-size:14px;
+}
+
+button{
+    font-size:15px;
+}
+
+}
+
+@media(max-width:600px){
+
+.card,
+.inventory-card{
+    padding:18px;
+}
+
+th,
+td{
+    padding:10px;
+}
+
+.header h1{
+    font-size:24px;
+}
+
+.header p{
+    font-size:14px;
+}
+
+}
